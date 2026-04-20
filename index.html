@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DogRoutine — Support</title>
+<meta name="description" content="DogRoutine support. Get help, contact the developer, find answers to common questions.">
+<style>
+:root {
+  --bg: #0A0D14;
+  --bg-elev: #141822;
+  --amber: #F5A524;
+  --amber-soft: #FFC875;
+  --amber-glow: rgba(245, 165, 36, 0.18);
+  --text: #E8ECF3;
+  --text-muted: #9CA3AF;
+  --border: rgba(245, 165, 36, 0.14);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+  padding: 56px 24px 72px;
+  background-image: radial-gradient(ellipse 80% 50% at top, var(--amber-glow) 0%, transparent 60%);
+}
+.container { max-width: 680px; margin: 0 auto; }
+.hero { text-align: center; margin-bottom: 40px; }
+.mascot {
+  font-size: 64px;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 24px var(--amber-glow));
+  display: inline-block;
+  animation: breath 3.5s ease-in-out infinite;
+}
+@keyframes breath {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+h1 {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--amber-soft) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.subtitle { color: var(--text-muted); font-size: 15px; letter-spacing: 0.01em; }
+.contact-card {
+  background: linear-gradient(135deg, rgba(245, 165, 36, 0.12) 0%, rgba(245, 165, 36, 0.04) 100%);
+  border: 1px solid rgba(245, 165, 36, 0.28);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+.contact-card .label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--amber);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.contact-card .email {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+  display: inline-block;
+}
+.contact-card .email:hover { border-bottom-color: var(--amber); }
+.contact-card .response-time {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 14px;
+  padding-left: 4px;
+}
+.faq {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 10px 28px;
+  margin-bottom: 18px;
+}
+details {
+  border-bottom: 1px solid rgba(245, 165, 36, 0.08);
+  padding: 18px 0;
+}
+details:last-child { border-bottom: none; }
+details summary {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::after {
+  content: '+';
+  color: var(--amber);
+  font-size: 20px;
+  font-weight: 300;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+details[open] summary::after { transform: rotate(45deg); }
+details .answer {
+  margin-top: 12px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.65;
+}
+details .answer p + p { margin-top: 10px; }
+details .answer code {
+  background: rgba(245, 165, 36, 0.1);
+  color: var(--amber-soft);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-family: 'SF Mono', Menlo, monospace;
+  font-size: 13px;
+}
+strong { color: var(--amber-soft); font-weight: 600; }
+a { color: var(--amber); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s ease; }
+a:hover { border-bottom-color: var(--amber); }
+.footer {
+  text-align: center;
+  margin-top: 48px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.footer-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  body { padding: 36px 16px 56px; }
+  h1 { font-size: 26px; }
+  .contact-card, .faq { padding: 22px; border-radius: 16px; }
+  .faq { padding: 6px 22px; }
+  .mascot { font-size: 54px; }
+  .contact-card .email { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<main class="container">
+  <header class="hero">
+    <div class="mascot">🐕</div>
+    <h1>Support</h1>
+    <p class="subtitle">We're here to help. Every question gets a reply.</p>
+  </header>
+
+  <div class="contact-card">
+    <div class="label">Contact</div>
+    <a href="mailto:onur.appdev@gmail.com?subject=DogRoutine%20Support" class="email">onur.appdev@gmail.com</a>
+    <div class="response-time">Typically replies within 1–2 business days</div>
+  </div>
+
+  <p class="section-title">Frequently Asked Questions</p>
+
+  <div class="faq">
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <div class="answer">
+        <p>Subscriptions are managed through Apple, not inside the app:</p>
+        <p>1. Open <strong>iOS Settings</strong><br>
+           2. Tap your <strong>Apple ID</strong> at the top<br>
+           3. Tap <strong>Subscriptions</strong><br>
+           4. Select <strong>DogRoutine</strong> → <strong>Cancel Subscription</strong></p>
+        <p>You'll keep premium access until the end of your current billing period.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I paid but premium isn't active. What do I do?</summary>
+      <div class="answer">
+        <p>Open DogRoutine, go to <strong>Settings</strong>, and tap <strong>Restore Purchases</strong>. This re-syncs your subscription status with Apple.</p>
+        <p>If it still doesn't unlock after a restart, email us with your Apple receipt and we'll sort it out.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>My reminders aren't showing up</summary>
+      <div class="answer">
+        <p>Make sure notifications are allowed:</p>
+        <p>1. Open <strong>iOS Settings → Notifications → DogRoutine</strong><br>
+           2. Enable <strong>Allow Notifications</strong><br>
+           3. Enable <strong>Sounds</strong> and <strong>Banners</strong></p>
+        <p>Also check that <strong>Focus mode</strong> or <strong>Do Not Disturb</strong> isn't silencing them.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can I back up or sync my data across devices?</summary>
+      <div class="answer">
+        <p>Not yet. DogRoutine stores everything locally on your device for privacy. Your data is included in standard iCloud device backups, so if you restore to a new iPhone, your dog profiles come with it.</p>
+        <p>Cross-device sync is on our roadmap — let us know if you'd like this feature.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I lost my data. Can you recover it?</summary>
+      <div class="answer">
+        <p>Unfortunately, no. Because DogRoutine doesn't upload data to any server, we have no copy of it. Your data lives entirely on your device.</p>
+        <p>If you deleted the app, check whether your iCloud backup contains a recent snapshot of your iPhone — restoring from that backup may bring it back.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What happens to my premium routines if I stop subscribing?</summary>
+      <div class="answer">
+        <p>Your premium routines are <strong>paused, not deleted</strong>. They stay safely stored on your device. When you subscribe again, they reactivate exactly where they left off — completion history, notes, and schedule intact.</p>
+        <p>Only the free-tier routines (walk, feeding, water, potty) remain active while you're on the free plan.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Why do I see ads? Can I remove them?</summary>
+      <div class="answer">
+        <p>A small banner ad appears at the bottom of the dashboard on the free tier. This helps support ongoing development.</p>
+        <p>Subscribing to any premium plan (Monthly, Yearly, or Lifetime) removes all ads instantly.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What data does DogRoutine collect?</summary>
+      <div class="answer">
+        <p>None, by us. All your dog profiles, routines, and photos stay on your device.</p>
+        <p>On the free tier, Google AdMob collects standard ad-related information (see our <a href="https://onurappdev.github.io/dogroutine-privacy/">Privacy Policy</a> for details). Premium users have no ads and no AdMob data collection.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can I request a feature or report a bug?</summary>
+      <div class="answer">
+        <p>Absolutely — we'd love to hear from you. Email <a href="mailto:onur.appdev@gmail.com?subject=DogRoutine%20Feedback">onur.appdev@gmail.com</a> with your idea or bug report.</p>
+        <p>For bugs, it helps to include: your iPhone model, iOS version, app version (in Settings), and a quick description of what happened.</p>
+      </div>
+    </details>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 DogRoutine</p>
+    <div class="footer-links">
+      <a href="https://onurappdev.github.io/dogroutine-privacy/">Privacy Policy</a>
+      <a href="https://onurappdev.github.io/dogroutine-terms/">Terms of Use</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
